@@ -38,6 +38,6 @@ Currently working as an **Engineer at [Appwrite](https://appwrite.io)** contribu
 ---
 
 ### ☕ Support
-If you like my work, you can [buy me a coffee](https://coff.ee/harshmahajan2345)!
+If you like my work, you can [buy me a coffee](https://buymeacoffee.com/harshmahajan2345)!
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://coff.ee/harshmahajan2345)
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/default-orange.png)](https://buymeacoffee.com/harshmahajan2345)
